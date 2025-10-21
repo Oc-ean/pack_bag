@@ -19,7 +19,6 @@ class CurrentAppLanguageNotifier extends Notifier<CurrentAppLanguage> {
     final savedLanguageCode = prefs.getString('app_language');
 
     if (savedLanguageCode != null) {
-      // If we have a saved language, use it
       final savedLanguage = AppLanguage.values.firstWhere(
         (lang) => lang.shortCode == savedLanguageCode,
         orElse: () => AppLanguage.english,

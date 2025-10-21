@@ -47,7 +47,6 @@ final currentAppThemeProvider =
   CurrentAppThemeNotifier.new,
 );
 
-// For system brightness tracking, use a simple provider with state
 class SystemBrightnessNotifier extends Notifier<Brightness> {
   @override
   Brightness build() {
